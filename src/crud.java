@@ -14,7 +14,7 @@ public class crud{
             Connection con= DriverManager.getConnection(url,user,pass);
             System.out.println("Connection Established");
 
-            /*String insert="insert into students(id,name,age) values(?,?,?)";
+            String insert="insert into students(id,name,age) values(?,?,?)";
             PreparedStatement smt=con.prepareStatement(insert);
             smt.setInt(1,101);
             smt.setInt(1,102);
@@ -23,7 +23,7 @@ public class crud{
             smt.setInt(3,20);
             smt.setInt(3,20);
             smt.executeUpdate();
-            System.out.println("Record inserted");*/
+            System.out.println("Record inserted");
 
             System.out.println("Reading records ");
             String select="select * from students";
